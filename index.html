@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hi Marianne!</title>
+    <meta property="og:title" content="click for free robux">
+    <meta property="og:description" content="mxqyani da goat">
+    <meta name="description" content="mxqyani da goat">
+    <meta property="og:image" content="https://ramos1404.github.io/m/dog.png">
+    <link rel="stylesheet" href="quilop.css">
+</head>
+
+<body>
+    <div id="note" class="overlay" role="dialog" aria-modal="true" aria-label="note">
+        <div class="window">
+            <div class="bar"><span>pls read</span><button id="close" aria-label="Close" hidden>✕</button></div>
+            <div class="text" id="page1">
+                <p>Hi, Marianne!</p>
+                <p>I hope you're well! I made this website since I thought it would be easier for the both of us this
+                    way XD<br><br>
+                    Initially, I wanted to ask you through dms but I find it hard to reach you these days, and the ig
+                    detox also doesn't make it any easier. I also don't want to weird you out by contacting you via
+                    other platforms. I hope this way is okay with you（＞人＜；）
+                </p>
+                <button class="btn" id="more">next →</button>
+            </div>
+            <div class="text" id="page2" hidden>
+                <p>
+                    It's been a while since we last talked so I thought maybe we could reconnect? <br><br>
+                    [PLUS there's also that thing that worried christa]<br><br>
+                    AND IN MY DEFENSE! before final exams season, you #pinkypromised
+                    we'd try out the Zus Coffee near uni and I've kept that in mind since then, I've been wondering
+                    if we'll ever push through with that?
+                    <br><br>
+                    I know it's a lot to ask but, would you like to talk over coffee?
+                </p>
+                <p class="sign">Sincerely yours, Che</p>
+            </div>
+        </div>
+    </div>
+
+    <main id="ask" class="screen">
+        <div class="pic"><img src="Business Man Cat GIF.gif" alt="" data-fallback="🥺"></div>
+        <h1>coffee with me?</h1>
+        <p>(〃￣︶￣)人(￣︶￣〃)</p>
+        <div class="row">
+            <button class="btn yes" id="yes">☆*:｡. YES .｡:*☆</button>
+            <button class="btn" id="no">no</button>
+        </div>
+        <p id="taunt" role="status"></p>
+    </main>
+
+    <main id="yay" class="screen" hidden>
+        <div class="pic"><img src="yippee.png" alt="" data-fallback="😱"></div>
+        <h1 class="big">YAY! >:)</h1>
+        <p>woah. that's crazy i can't believe u said yes😱</p>
+        <button class="btn" data-go="when">next →</button>
+    </main>
+
+    <main id="when" class="screen" hidden>
+        <div class="pic"><img src="think.png" alt="" data-fallback="🗓️"></div>
+        <h1>Since I know how busy your schedule can be...</h1>
+        <p>🫵YOU🫵 choose the day for our hangout!!! :P</p>
+        <input type="date" id="date" aria-label="Date">
+        <input type="time" id="time" aria-label="Time">
+        <button class="btn" id="when-next" disabled>next →</button>
+    </main>
+
+    <main id="done" class="screen" hidden>
+        <div class="pic"><img src="14941150736830696262.webp" alt="" data-fallback="🫶"></div>
+        <h1 class="big">Thank you for your time</h1>
+        <p>see you then!</p>
+        <p id="summary" class="card"></p>
+        <p id="status" role="status"></p>
+        <button class="btn" id="backup" hidden>button</button>
+    </main>
+    <script src="yani.js"></script>
+</body>
+
+</html>
