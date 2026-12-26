@@ -1,3 +1,4 @@
+const FRIEND = "Marianne";
 const ACCESS_KEY = "49c5c69c-37b3-4b88-b204-8ee7d414ce57";
 
 const $ = (s) => document.querySelector(s);
